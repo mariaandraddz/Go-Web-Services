@@ -13,3 +13,5 @@
 - **DB.Query()** (quando buscamos dados do banco de dados)
 - Usando **Prepare()** é opcional! Mas por que é interessante utilizar? Prepara uma instrução SQL - isso pode levar a um melhor desempenho se a mesma instrução for executada várias vezes (potencialmente com dados diferentes para seus placeholders)
 - a declaração preparada não for fechada **(stmt.Close()**
+----
+Feito com carinho por <a href="https://www.linkedin.com/in/mariaeduardaandradee/">Maria Eduarda</a> 🐈
